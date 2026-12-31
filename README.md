@@ -9,3 +9,20 @@ Here you'll find my solutions to various machine learning and deep learning prob
 TensorTonic is a platform where you can implement core algorithms of Machine Learning from scratch.
 
 This repository contains my personal solutions to these problems, automatically synchronized from the platform.
+
+
+<!-- tensortonic:start -->
+# ADITYA KUMAR's TensorTonic Solutions
+
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
+
+<p align="center">
+  <img src="https://www.tensortonic.com/api/badge/hustlewthadi.svg" alt="TensorTonic Verified Solutions" width="100%" />
+</p>
+
+| Problem | Description |
+|---|---|
+| [Implement Hinge Loss (Binary SVM)](https://www.tensortonic.com/problems/hinge-loss?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute binary SVM hinge loss from signed labels and prediction scores using the required margin. |
+
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/hustlewthadi?utm_source=github&utm_medium=community&utm_campaign=solutions)
+<!-- tensortonic:end -->
